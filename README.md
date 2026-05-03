@@ -17,4 +17,5 @@ Created Cloud Trail
 
 View Logs in CloudWatch
 
-<img width="1907" height="794" alt="image" src="https://github.com/user-attachments/assets/3ce79f13-bf2e-40e4-9996-b4edb1847478" />
+<img width="1916" height="781" alt="image" src="https://github.com/user-attachments/assets/08e8158c-73db-459b-9def-0048d53e72e1" />
+
