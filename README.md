@@ -8,11 +8,12 @@ Create a S3 bucket, with no public access and upload files to the bucket
 
 <img width="1893" height="844" alt="image" src="https://github.com/user-attachments/assets/4ccc9209-6b80-4a73-acb2-0f52e1fb5d0e" />
 
-view the logs using cloudwatch for the uploaded files.
+
 
 Created Cloud Trail
 
 <img width="1894" height="571" alt="image" src="https://github.com/user-attachments/assets/6e907c63-4285-4c0e-bcee-48486b90199a" />
+
 
 View Logs in CloudWatch
 
